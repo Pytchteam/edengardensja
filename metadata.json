@@ -1,0 +1,5 @@
+{
+  "name": "Eden Gardens JA",
+  "description": "Premium Caribbean Wellness Concierge & Guided Herbal Solutions",
+  "requestFramePermissions": ["geolocation"]
+}

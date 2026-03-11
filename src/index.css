@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-eden-green-dark: #1A2F23;
+  --color-eden-green: #2D4F3C;
+  --color-eden-gold: #C5A059;
+  --color-eden-cream: #F9F7F2;
+  --color-eden-earth: #4A3728;
+}
+
+@layer base {
+  body {
+    @apply bg-eden-cream text-eden-green-dark font-sans;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+.btn-primary {
+  @apply bg-eden-green text-eden-cream px-8 py-4 rounded-full font-medium transition-all hover:bg-eden-green-dark hover:scale-105 active:scale-95 shadow-md;
+}
+
+.btn-secondary {
+  @apply border-2 border-eden-green text-eden-green px-8 py-4 rounded-full font-medium transition-all hover:bg-eden-green hover:text-eden-cream active:scale-95;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
